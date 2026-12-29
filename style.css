@@ -78,6 +78,8 @@ h1::after {
   overflow: hidden;
   box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
   transition: transform 0.2s;
+  min-width: 0;
+  width: 100%;
 }
 
 .color-box:hover {
@@ -137,8 +139,10 @@ h1::after {
   }
 
   .palette-container {
+    display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px;
+    gap: 12px;
+    width: 100%;
   }
 
   .color {
@@ -149,10 +153,13 @@ h1::after {
     padding: 8px;
     font-size: 0.75rem;
     gap: 5px;
+    flex-wrap: wrap;
+    min-width: 0;
   }
 
   .hex-value {
     font-size: 0.7rem;
     letter-spacing: 0;
+    overflow-wrap: anywhere;
   }
 }
